@@ -30,8 +30,9 @@ function showPage(pageName) {
     // 1. Sembunyikan semua konten
     document.getElementById('content-home').style.display = 'none';
     document.getElementById('content-emodul').style.display = 'none';
+    document.getElementById('content-rpl').style.display = 'none';
+    document.getElementById('content-refleksi').style.display = 'none';
     document.getElementById('content-contact').style.display = 'none';
-    
     // 2. Hapus warna aktif di sidebar
     const links = document.querySelectorAll('.nav-link');
     links.forEach(link => link.classList.remove('active'));
